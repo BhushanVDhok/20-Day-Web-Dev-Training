@@ -43,5 +43,6 @@
 | 02  | React forms & API state | ✅ Done |
 | 03  | TypeScript essentials | ✅ Done |
 | 04  | Reusable UI & front-end testing | ✅ Done |
-| 05–20 | … | ⏳ Upcoming |
+| 05  | Front-end checkpoint – mini-dashboard | ✅ Done |
+| 06–20 | … | ⏳ Upcoming |
 | Capstone | Employee Management System | ⏳ Upcoming |
